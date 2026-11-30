@@ -5,3 +5,4 @@
 [submodule "jaspSyntax"]
 	path = jaspSyntax
 	url = https://github.com/jasp-stats/jaspSyntax
+	branch = master
