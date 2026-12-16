@@ -2,6 +2,11 @@
 	path = .registry
 	url = https://github.com/jasp-stats/jasp-stats.r-universe.dev
 	branch = HEAD
+[submodule "jaspBayesCore"]
+	path = jaspBayesCore
+	url = https://github.com/jasp-stats/jaspBayesCore
+	branch = main
+	subdir = r-pkg
 [submodule "jaspSyntax"]
 	path = jaspSyntax
 	url = https://github.com/jasp-stats/jaspSyntax
